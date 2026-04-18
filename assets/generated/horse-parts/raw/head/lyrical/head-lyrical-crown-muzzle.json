@@ -1,0 +1,13 @@
+{
+  "id": "head-lyrical-crown-muzzle",
+  "slot": "head",
+  "style": "lyrical",
+  "model": "qwen-image-2.0",
+  "size": "1024*1024",
+  "prompt": "像素风游戏角色部件素材，单独部件，透明背景，3/4 侧向，马头统一朝向画面右侧，固定朝向，固定光源，主体居中，留足边缘空白，适合后续拼装成一匹抽象马，游戏内可读性优先，风格参考《元气骑士》式清晰像素读性，但不要直接模仿现有角色。 槽位：头部。 风格：唯美。 目标：鼻梁更修长，额前带花冠和细金边。 马头部件，唯美神圣风，修长鼻梁，额前有花冠与细金边，象牙白与柔金配色，神话感强但仍保留像素可读性。 必须只生成单个马部件，不要生成完整的马，也不要额外加入其他部件。",
+  "negativePrompt": "完整马，全身角色，多部件同时出现，复杂场景，背景，地面，文字，水印，UI，海报构图，低分辨率，低画质，模糊，肢体畸形，结构漂移，光源混乱，透视错误，写实摄影感，3D渲染感，过度平滑，噪点脏污，不透明底。",
+  "promptExtend": false,
+  "watermark": false,
+  "generatedAt": "2026-04-18T04:47:54.959Z",
+  "sourceImageUrl": "https://dashscope-7c2c.oss-accelerate.aliyuncs.com/7d/d7/20260418/76483b06/aea3c3b6-88c9-4f3f-b176-3415e432bf9b.png?Expires=1777093469&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=FzyWSW%2BUB8hXF%2FeOegF7zUtLF70%3D"
+}

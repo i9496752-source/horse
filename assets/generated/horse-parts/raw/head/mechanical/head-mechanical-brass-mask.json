@@ -1,0 +1,13 @@
+{
+  "id": "head-mechanical-brass-mask",
+  "slot": "head",
+  "style": "mechanical",
+  "model": "qwen-image-2.0",
+  "size": "1024*1024",
+  "prompt": "像素风游戏角色部件素材，单独部件，透明背景，3/4 侧向，马头统一朝向画面右侧，固定朝向，固定光源，主体居中，留足边缘空白，适合后续拼装成一匹抽象马，游戏内可读性优先，风格参考《元气骑士》式清晰像素读性，但不要直接模仿现有角色。 槽位：头部。 风格：机械。 目标：像马脸前半段被铜制面甲和镜片替换。 马头部件，机械风，黄铜面甲覆盖前脸，钢制下颚铰链，镜片眼罩，轮廓硬朗，颈部连接处清楚。 必须只生成单个马部件，不要生成完整的马，也不要额外加入其他部件。",
+  "negativePrompt": "完整马，全身角色，多部件同时出现，复杂场景，背景，地面，文字，水印，UI，海报构图，低分辨率，低画质，模糊，肢体畸形，结构漂移，光源混乱，透视错误，写实摄影感，3D渲染感，过度平滑，噪点脏污，不透明底。",
+  "promptExtend": false,
+  "watermark": false,
+  "generatedAt": "2026-04-18T04:47:26.247Z",
+  "sourceImageUrl": "https://dashscope-7c2c.oss-accelerate.aliyuncs.com/7d/83/20260418/76483b06/d053408c-7ab8-436d-ac68-3f2606d1af3c.png?Expires=1777093431&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=5zzQYrlBek%2F9lVypUanrmvefS7M%3D"
+}

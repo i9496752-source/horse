@@ -1,0 +1,33 @@
+{
+  "generatedAt": "2026-04-18T04:43:51.733Z",
+  "masterSize": 96,
+  "runtimeSize": 48,
+  "paletteColors": 48,
+  "entries": [
+    {
+      "id": "head-natural-hallowed-profile",
+      "slot": "head",
+      "style": "natural",
+      "sourcePath": "assets\\generated\\horse-parts\\raw\\head\\natural\\head-natural-hallowed-profile.png",
+      "sourceMetaPath": "assets\\generated\\horse-parts\\raw\\head\\natural\\head-natural-hallowed-profile.json",
+      "output": {
+        "master": "assets\\generated\\horse-parts\\master\\head\\natural\\head-natural-hallowed-profile.png",
+        "runtime": "assets\\generated\\horse-parts\\runtime\\head\\natural\\head-natural-hallowed-profile.png"
+      },
+      "placement": {
+        "mode": "bottom-center",
+        "anchorX": 52,
+        "anchorY": 40,
+        "left": 37,
+        "top": 6
+      },
+      "sourceBounds": {
+        "width": 861,
+        "height": 948,
+        "fittedWidth": 31,
+        "fittedHeight": 34
+      },
+      "generatedAt": "2026-04-18T04:43:51.939Z"
+    }
+  ]
+}

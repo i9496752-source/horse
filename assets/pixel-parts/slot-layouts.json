@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "masterSize": 96,
+  "runtimeSize": 48,
+  "paletteColors": 48,
+  "slots": {
+    "head": {
+      "fitBox": { "width": 42, "height": 34 },
+      "anchor": { "x": 52, "y": 40 },
+      "mode": "bottom-center"
+    },
+    "body": {
+      "fitBox": { "width": 56, "height": 40 },
+      "anchor": { "x": 48, "y": 48 },
+      "mode": "center"
+    },
+    "forelegs": {
+      "fitBox": { "width": 28, "height": 34 },
+      "anchor": { "x": 40, "y": 56 },
+      "mode": "top-center"
+    },
+    "hindlegs": {
+      "fitBox": { "width": 30, "height": 34 },
+      "anchor": { "x": 58, "y": 57 },
+      "mode": "top-center"
+    },
+    "mane": {
+      "fitBox": { "width": 46, "height": 34 },
+      "anchor": { "x": 48, "y": 39 },
+      "mode": "bottom-center"
+    },
+    "tail": {
+      "fitBox": { "width": 30, "height": 30 },
+      "anchor": { "x": 28, "y": 49 },
+      "mode": "right-center"
+    },
+    "aura": {
+      "fitBox": { "width": 64, "height": 52 },
+      "anchor": { "x": 48, "y": 38 },
+      "mode": "center"
+    }
+  }
+}
